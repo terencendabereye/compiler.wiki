@@ -1,4 +1,4 @@
-# `var` Create variable or Initialise variable
+# `var` : Create variable or Initialise variable
 This function creates a variable and can initialise the variable with data.
 
 ## Usage
@@ -14,6 +14,7 @@ eg;
 * `var %(varName) @(memoryAddress)`
 * `var %(varName) @(memoryAddress) #(hexValue)`
 * `var %(varName) @(memoryAddress) (decValue)`
+* `var %(varName) @(memoryAddress) %(otherVarName)
 
 # `free` Forget variable
 
